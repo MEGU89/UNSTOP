@@ -226,7 +226,7 @@ function App() {
                     className={`room-box ${getRoomStatus(room)}`}
                     title={`Room ${room}`}
                   >
-                    {room % 100 || 7}
+                    {room}
                   </div>
                 ))}
               </div>
